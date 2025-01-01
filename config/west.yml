@@ -1,0 +1,19 @@
+manifest:
+  defaults:
+    revision: main
+  remotes:
+    - name: zmkfirmware
+      url-base: https://github.com/zmkfirmware
+    - name: Good-Great-Grand-Wonderful
+      url-base: https://github.com/Good-Great-Grand-Wonderful
+  projects:
+    - name: zmk
+      remote: zmkfirmware
+      revision: d0016b34f88b76bd0c1fb5964bbae9d1916dcf76
+      import: app/west.yml
+    - name: gggw-zmk-keebs
+      remote: Good-Great-Grand-Wonderful
+      revision: main
+      import: config/west.yml
+  self:
+    path: config
