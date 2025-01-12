@@ -1,7 +1,7 @@
 # crosses-keyboard-config
 
 Crosses BT 54 (gggw) firmware with the keymap ported from
-[semi1204/sofle-keyboard-config](https://github.com/semi1204/sofle-keyboard-config) (`initial-keymap`).
+[semi1204/sofle-keyboard-config](https://github.com/semi1204/sofle-keyboard-config) (main).
 
 - Base: Sofle layout without the middle column. Thumbs: L Option / Space-Cmd / Fn1-Esc, R B-Ctrl / Space-Fn2 / RCmd.
 - Left Space: tap = Space, hold = Cmd (balanced 200 ms; Windows profile: Ctrl).
