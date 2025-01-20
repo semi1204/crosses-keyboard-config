@@ -42,7 +42,7 @@ dda755c72c0449ac8c2eee41ce06be9f2e9e2d460daf566fa7ef2e1a86464c38  crosses_54_lef
 The keymap tweaks above were then flashed to the right half only; the left image is unchanged:
 
 ```text
-9578d4405d36819c9f3c4c5b7c8a9a045546aeb261ac08787d7f522598753883  crosses_54_right.uf2
+595696bff8714330abe25e492c7dbc7d34e6fae8a20c4ef415ba463a36ba7d5b  crosses_54_right.uf2
 ```
 
 Build through GitHub Actions and use the file matching each half. Bluetooth bonds and saved Studio overrides live in device storage; this repository contains firmware sources and the compiled keymap.
