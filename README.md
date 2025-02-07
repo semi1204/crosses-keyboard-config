@@ -46,7 +46,7 @@ dda755c72c0449ac8c2eee41ce06be9f2e9e2d460daf566fa7ef2e1a86464c38  crosses_54_lef
 Current deployed images for both halves:
 
 ```text
-8a140be372b64fcd2de66ec994f73c7c8bcf351b2dd998d0d5dd538fb63171f0  crosses_54_right.uf2
+43b40d392918c08352f43db56d1eb707e0c4a3ce3e66876c7eb43d607812e2fb  crosses_54_right.uf2
 f95f094c993743a5fec820124e6ad651e4aa300a3e26a38e6da5682af5ca881d  crosses_54_left.uf2
 ```
 
