@@ -30,6 +30,7 @@ These pin assignments describe the tested PCB revision. GPIO numbers above are r
 - On the Fn2 layer, 9/0 are Back/Forward and semicolon is line end (Cmd+Right on Mac, End on the Windows profile), matching Caps+; in the Linux kanata nav layer. H is line start; the Enter position types ' (" with the left Space/Command thumb, which is Shift on Fn2).
 - On AUTO MOUSE, tapping S is middle click; holding S turns the right ball into a scroll wheel. U is also left click.
 - On AUTO MOUSE, the left Option thumb taps as left click (quick re-taps give double/triple click); holding it past 150 ms turns the right ball into a scroll wheel (no Option).
+- Holding S+D gives the pairs `()` `{}` `[]` on J/K/L. Adding the right B thumb types only the opening one `(` `{` `[` on the same keys, the right Space thumb only the closing one `)` `}` `]`.
 - Pair keys (`()` `{}` `[]` `""` `''` `<>`): tapped they type the pair with the cursor between, which replaces a selection. Held 200 ms they wrap the selection instead (cut, pair, paste back between; the selection is left on the clipboard).
 - On the Fn2 layer, comma zooms out and period zooms in (Cmd -/= on Mac, Alt -/= on the Windows profile).
 - On the Fn2 layer, the left ball zooms with Cmd +/- (Alt +/- on the Windows profile) via the local `modules/scroll-keys` input processor.
@@ -47,7 +48,7 @@ d9b915746aa900d84058b54c02de8e0dadd6c0c72fab99ff5afbdd837c27b905  crosses_54_rig
 dda755c72c0449ac8c2eee41ce06be9f2e9e2d460daf566fa7ef2e1a86464c38  crosses_54_left.uf2
 ```
 
-Current deployed images for both halves. Switching central roles required a settings reset on both halves and re-pairing the hosts:
+Current deployed images for both halves: switching central roles required a settings reset on both halves and re-pairing the hosts:
 
 ```text
 0e18a1ba7b04b274f0591f17e67b87b0023a82a1a36f4f33d1014ea71ed6305e  crosses_54_right.uf2
