@@ -48,7 +48,7 @@ d9b915746aa900d84058b54c02de8e0dadd6c0c72fab99ff5afbdd837c27b905  crosses_54_rig
 dda755c72c0449ac8c2eee41ce06be9f2e9e2d460daf566fa7ef2e1a86464c38  crosses_54_left.uf2
 ```
 
-Current deployed images for both halves. Switching central roles required a settings reset on both halves and re-pairing the hosts:
+Current deployed images for both halves: switching central roles required a settings reset on both halves and re-pairing the hosts:
 
 ```text
 0e18a1ba7b04b274f0591f17e67b87b0023a82a1a36f4f33d1014ea71ed6305e  crosses_54_right.uf2
