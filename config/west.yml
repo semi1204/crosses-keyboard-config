@@ -9,11 +9,11 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: d0016b34f88b76bd0c1fb5964bbae9d1916dcf76
+      revision: ac7f75b8591d39aaf3b66b9d26f26c9ed921a009
       import: app/west.yml
     - name: gggw-zmk-keebs
       remote: Good-Great-Grand-Wonderful
-      revision: main
+      revision: zephyr-4.1
       import: config/west.yml
   self:
     path: config
